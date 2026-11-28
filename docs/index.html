@@ -38,9 +38,10 @@
       }
 
       function bodyOnLoad() {
-        checkServerStatus('qa22mysql', 'https://qa22-mysql.nightly.sakaiproject.org');
         checkServerStatus('qa23maria', 'https://qa23-maria.nightly.sakaiproject.org');
         checkServerStatus('qa23mysql8', 'https://qa23-mysql8.nightly.sakaiproject.org');
+        checkServerStatus('qa27maria', 'https://qa27-maria.nightly.sakaiproject.org');
+        checkServerStatus('qa27mysql8', 'https://qa27-mysql8.nightly.sakaiproject.org');
         checkServerStatus('qa25maria', 'https://qa25-maria.nightly.sakaiproject.org');
         checkServerStatus('qa25mysql8', 'https://qa25-mysql8.nightly.sakaiproject.org');
         checkServerStatus('trunkmysql8', 'https://trunk-mysql8.nightly.sakaiproject.org');
@@ -77,13 +78,13 @@
                     </thead>
                     <tbody>
                     <tr class="table-secondary">
-                        <td colspan="6"><b>27 (Master) Test Instance(s) - Primary servers for QA testing fixed Jiras</b>
+                        <td colspan="6"><b>28 (Master) Test Instance(s) - Primary servers for QA testing fixed Jiras</b>
                         </td>
                     </tr>
                     <tr>
                         <td><span class="bi bi-x-circle-fill text-danger" id="trunkmaria"
                                   title="Server is offline"></span></td>
-                        <td><a href="https://trunk-maria.nightly.sakaiproject.org/portal/">Trunk (master) on MariaDB</a>
+                        <td><a href="https://trunk-maria.nightly.sakaiproject.org/portal/">Trunk (master, Sakai 28) on MariaDB</a>
                         </td>
                         <td>
                             <div aria-multiselectable="true" class="panel-group" id="accordion-trunkmaria"
@@ -95,7 +96,7 @@
                                                data-bs-parent="#accordion-trunkmaria"
                                                data-bs-toggle="collapse" href="#collapsesakaimastermaria"
                                                role="button">
-                                                Trunk/Master MariaDB description
+                                                Trunk/Master (Sakai 28) MariaDB description
                                             </a>
                                         </div>
                                     </div>
@@ -122,7 +123,7 @@
                     <tr>
                         <td><span class="bi bi-x-circle-fill text-danger" id="trunkmysql8"
                                   title="Server is offline"></span></td>
-                        <td><a href="https://trunk-mysql8.nightly.sakaiproject.org/portal/">Trunk (master) on MySQL
+                        <td><a href="https://trunk-mysql8.nightly.sakaiproject.org/portal/">Trunk (master, Sakai 28) on MySQL
                             8</a></td>
                         <td>
                             <div aria-multiselectable="true" class="panel-group" id="accordion-trunkmysql8"
@@ -134,7 +135,7 @@
                                                data-bs-parent="#accordion-trunkmysql8"
                                                data-bs-toggle="collapse" href="#collapsesakaimastermysql"
                                                role="button">
-                                                Trunk/Master MySQL 8 description
+                                                Trunk/Master (Sakai 28) MySQL 8 description
                                             </a>
                                         </div>
                                     </div>
@@ -156,6 +157,77 @@
                         <td><a href="https://trunk-mysql8.nightly.sakaiproject.org/logs/">Tomcat Logs</a></td>
                         <td><a href="https://trunk-mysql8.nightly.sakaiproject.org/tail/">Tail Catalina Log</a></td>
                         <td><a href="https://trunk-mysql8.nightly.sakaiproject.org/sakai/sakai.properties">sakai.properties</a>
+                        </td>
+                    </tr>
+                    <tr class="table-secondary">
+                        <td colspan="6"><b>27.x Test Instance(s)</b></td>
+                    </tr>
+                    <tr>
+                        <td><span class="bi bi-x-circle-fill text-danger" id="qa27maria"
+                                  title="Server is offline"></span></td>
+                        <td><a href="https://qa27-maria.nightly.sakaiproject.org/">27.x Branch (pre-release) on
+                            MariaDB</a></td>
+                        <td>
+                            <div aria-multiselectable="true" class="panel-group" id="accordion-qa27maria"
+                                 role="tablist">
+                                <div class="panel panel-default">
+                                    <div class="panel-heading" id="describesakai27maria" role="tab">
+                                        <div class="panel-title">
+                                            <a aria-controls="collapsesakai27maria" aria-expanded="true"
+                                               data-bs-parent="#accordion-qa27maria"
+                                               data-bs-toggle="collapse" href="#collapsesakai27maria"
+                                               role="button">
+                                                27.x MariaDB description
+                                            </a>
+                                        </div>
+                                    </div>
+                                    <div aria-labelledby="describesakai27maria" class="panel-collapse collapse" id="collapsesakai27maria"
+                                         role="tabpanel">
+                                        <div class="panel-body">
+                                            <p>Sakai 27 has not been released yet. This instance tracks the 27.x
+                                                branch and contains the latest patches merged for the upcoming release.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </td>
+                        <td><a href="https://qa27-maria.nightly.sakaiproject.org/logs/">Tomcat Logs</a></td>
+                        <td><a href="https://qa27-maria.nightly.sakaiproject.org/tail/">Tail Catalina Log</a></td>
+                        <td><a href="https://qa27-maria.nightly.sakaiproject.org/sakai/sakai.properties">sakai.properties</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><span class="bi bi-x-circle-fill text-danger" id="qa27mysql8"
+                                  title="Server is offline"></span></td>
+                        <td><a href="https://qa27-mysql8.nightly.sakaiproject.org/">27.x Branch (pre-release) on MySQL
+                            8</a></td>
+                        <td>
+                            <div aria-multiselectable="true" class="panel-group" id="accordion-qa27mysql8"
+                                 role="tablist">
+                                <div class="panel panel-default">
+                                    <div class="panel-heading" id="describesakai27mysql8" role="tab">
+                                        <div class="panel-title">
+                                            <a aria-controls="collapsesakai27mysql8" aria-expanded="true"
+                                               data-bs-parent="#accordion-qa27mysql8"
+                                               data-bs-toggle="collapse" href="#collapsesakai27mysql8"
+                                               role="button">
+                                                27.x MySQL 8 description
+                                            </a>
+                                        </div>
+                                    </div>
+                                    <div aria-labelledby="describesakai27mysql8" class="panel-collapse collapse" id="collapsesakai27mysql8"
+                                         role="tabpanel">
+                                        <div class="panel-body">
+                                            <p>Sakai 27 has not been released yet. This instance tracks the 27.x
+                                                branch and contains the latest patches merged for the upcoming release.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </td>
+                        <td><a href="https://qa27-mysql8.nightly.sakaiproject.org/logs/">Tomcat Logs</a></td>
+                        <td><a href="https://qa27-mysql8.nightly.sakaiproject.org/tail/">Tail Catalina Log</a></td>
+                        <td><a href="https://qa27-mysql8.nightly.sakaiproject.org/sakai/sakai.properties">sakai.properties</a>
                         </td>
                     </tr>
                     <tr class="table-secondary">
@@ -341,7 +413,7 @@
                         <td><span class="bi bi-x-circle-fill text-danger" id="qa1us" title="Server is offline"></span>
                         </td>
                         <td>
-                            <a href="https://qa1-us.nightly.sakaiproject.org/portal">23.3 on MySQL 8</a></td>
+                            <a href="https://qa1-us.nightly.sakaiproject.org/portal">23.5 on MySQL 8</a></td>
                         <td>
                             <div aria-multiselectable="true" class="panel-group" id="accordion-qa1us" role="tablist">
                                 <div class="panel panel-default">
@@ -350,14 +422,14 @@
                                             <a aria-controls="collapsesakaiqa1" aria-expanded="true" data-bs-parent="#accordion-qa1us"
                                                data-bs-toggle="collapse" href="#collapsesakaiqa1"
                                                role="button">
-                                                Sakai 23.3 server description
+                                                Sakai 23.5 server description
                                             </a>
                                         </div>
                                     </div>
                                     <div aria-labelledby="describesakaiqa2" class="panel-collapse collapse" id="collapsesakaiqa1"
                                          role="tabpanel">
                                         <div class="panel-body">
-                                            <p>Sakai 23.3 is the latest stable release.</p>
+                                            <p>Sakai 23.5 is the latest stable release.</p>
                                             <p>Data retention is managed manually for this QA server.</p>
                                         </div>
                                     </div>
@@ -368,44 +440,6 @@
                         <td><a href="https://qa1-us.nightly.sakaiproject.org/tail/">Tail Catalina Log</a></td>
                         <td>
                             <a href="https://qa1-us.nightly.sakaiproject.org/sakai/sakai.properties">sakai.properties</a>
-                        </td>
-                    </tr>
-                    <tr class="table-secondary">
-                        <td colspan="6"><b>22.x Test Instance(s)</b></td>
-                    </tr>
-                    <tr>
-                        <td><span class="bi bi-x-circle-fill text-danger" id="qa22mysql"
-                                  title="Server is offline"></span></td>
-                        <td><a href="https://qa22-mysql.nightly.sakaiproject.org/">22.x Maintenance Branch on MySQL
-                            5.7</a></td>
-                        <td>
-                            <div aria-multiselectable="true" class="panel-group" id="accordion-qa22mysql"
-                                 role="tablist">
-                                <div class="panel panel-default">
-                                    <div class="panel-heading" id="describesakai22mysql" role="tab">
-                                        <div class="panel-title">
-                                            <a aria-controls="collapsesakai22mysql" aria-expanded="true"
-                                               data-bs-parent="#accordion-qa22mysql"
-                                               data-bs-toggle="collapse" href="#collapsesakai22mysql"
-                                               role="button">
-                                                22.x MySQL description
-                                            </a>
-                                        </div>
-                                    </div>
-                                    <div aria-labelledby="describesakai22mysql" class="panel-collapse collapse" id="collapsesakai22mysql"
-                                         role="tabpanel">
-                                        <div class="panel-body">
-                                            <p>Contains the latest available patches for Sakai 22 that have been added
-                                                since the tagged
-                                                community release.</p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </td>
-                        <td><a href="https://qa22-mysql.nightly.sakaiproject.org/logs/">Tomcat Logs</a></td>
-                        <td><a href="https://qa22-mysql.nightly.sakaiproject.org/tail/">Tail Catalina Log</a></td>
-                        <td><a href="https://qa22-mysql.nightly.sakaiproject.org/sakai/sakai.properties">sakai.properties</a>
                         </td>
                     </tr>
                     <tr class="table-secondary">
@@ -583,14 +617,15 @@
                                 nightlies:</strong>
                         </div>
                         <ul class="list-group list-group-flush">
-                            <li class="list-group-item">(Common) Java 11.0.27 (Temurin)</li>
-                            <li class="list-group-item">(Common) Java 17.0.15 (Temurin)</li>
-                            <li class="list-group-item">(Common) Maven 3.9.9</li>
+                            <li class="list-group-item">(Common) Java 11.0.33.1 (Temurin)</li>
+                            <li class="list-group-item">(Common) Java 17.0.21.1 (Temurin)</li>
+                            <li class="list-group-item">(Common) Java 21.0.13.1 (Temurin)</li>
+                            <li class="list-group-item">(Common) Maven 3.9.16</li>
                             <li class="list-group-item">(Common) MariaDB 10.6.25, MySQL 8.4.11</li>
-                            <li class="list-group-item">Sakai master - Tomcat 9.0.105 - Java 17</li>
+                            <li class="list-group-item">Sakai master (28) - Tomcat 10.1.60 - Java 21</li>
+                            <li class="list-group-item">Sakai 27 - Tomcat 10.1.60 - Java 21</li>
                             <li class="list-group-item">Sakai 25 - Tomcat 9.0.105 - Java 17</li>
                             <li class="list-group-item">Sakai 23 - Tomcat 9.0.105 - Java 11</li>
-                            <li class="list-group-item">Sakai 22 - Tomcat 9.0.105 - Java 11</li>
                         </ul>
                     </div>
                 </div>
