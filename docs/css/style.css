@@ -1,7 +1,7 @@
 /* Fix for accordion column shifting */
-.table th:nth-child(1) { width: 5%; }
+.table th:nth-child(1) { width: 7%; white-space: nowrap; }
 .table th:nth-child(2) { width: 20%; }
-.table th:nth-child(3) { width: 35%; }
+.table th:nth-child(3) { width: 33%; }
 .table th:nth-child(4) { width: 15%; }
 .table th:nth-child(5) { width: 15%; }
 .table th:nth-child(6) { width: 10%; }
@@ -87,7 +87,7 @@
 /* Improve accordion styling */
 .panel-title a {
     display: block;
-    padding: 0.75rem 0;
+    padding: 0;
     text-decoration: none;
 }
 
