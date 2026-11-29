@@ -21,7 +21,7 @@ install_sakai() { sudo install -o sakai -g sakai -m "$1" "$2" "$3" }
 install_sakai 0640 catalina.properties ${CATALINA_BASE}/conf/catalina.properties
 install_sakai 0640 context.xml ${CATALINA_BASE}/conf/context.xml
 install_sakai 0755 setenv.sh ${CATALINA_BASE}/bin/setenv.sh
-sudo install -o sakai -g jenkins -m 0640 27.properties ${CATALINA_BASE}/sakai/sakai.properties
+sudo install -o sakai -g jenkins -m 0644 27.properties ${CATALINA_BASE}/sakai/sakai.properties
 cd ${CATALINA_BASE}
 source bin/common.sh
 
